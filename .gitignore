@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Impeccable OS-specific binary (downloaded on first run by launcher)
+.agents/skills/impeccable/scripts/bin/
